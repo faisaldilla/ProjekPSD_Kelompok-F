@@ -45,39 +45,29 @@ Bukti kontribusi setiap anggota dapat dilihat pada riwayat commit di tab **Commi
 
 ## Struktur Repositori
 
-Sesuaikan nama berkas berikut dengan isi repositori yang sebenarnya.
-
 ```
 ProjekPSD_Kelompok-F/
 ├── README.md
-├── requirements.txt
-├── data/
-│   └── student_dropout_dataset_v3.csv
-├── notebook/
-│   └── [nama_notebook].ipynb
-├── laporan/
-│   └── [Laporan_Akhir].pdf
-├── slide/
-│   └── [Slide_Presentasi].pdf
-└── docs/
-    ├── dokumentasi_penggunaan_ai.md
-    └── pembagian_tugas.md
+├── .gitignore
+├── student_dropout_dataset_v3.csv
+└── OUTPUT PROJECT/
+    ├── PSDS.ipynb
+    ├── PSD Kelompok F.pdf
+    └── PPT_Projek PSD KELOMPOK F.pdf
 ```
 
-| Berkas atau folder | Isi |
+| Berkas | Isi |
 |---|---|
-| `data/` | Dataset dari Kaggle |
-| `notebook/` | Notebook berisi seluruh kode dan output analisis |
-| `laporan/` | Laporan akhir Bab I sampai Bab V dalam format PDF |
-| `slide/` | Slide presentasi |
-| `docs/` | Dokumentasi penggunaan AI dan pembagian tugas |
-| `requirements.txt` | Daftar library yang dibutuhkan |
+| `student_dropout_dataset_v3.csv` | Dataset dari Kaggle |
+| `OUTPUT PROJECT/PSDS.ipynb` | Notebook berisi seluruh kode dan output analisis |
+| `OUTPUT PROJECT/PSD Kelompok F.pdf` | Laporan akhir Bab I sampai Bab V beserta lampiran (dokumentasi AI dan pembagian tugas) |
+| `OUTPUT PROJECT/PPT_Projek PSD KELOMPOK F.pdf` | Slide presentasi |
 
 ## Petunjuk Menjalankan Notebook
 
 ### Opsi 1. Google Colab (disarankan)
 
-1. Buka notebook di Google Colab: **[LINK GOOGLE COLAB]**.
+1. Buka notebook di Google Colab: [PSDS.ipynb di Colab](https://colab.research.google.com/github/faisaldilla/ProjekPSD_Kelompok-F/blob/main/OUTPUT%20PROJECT/PSDS.ipynb).
 2. Pilih menu **Runtime**, lalu **Run all**.
 3. Notebook mengunduh dataset langsung dari Kaggle memakai library `kagglehub`, jadi tidak perlu mengunggah berkas CSV. Jika Kaggle meminta autentikasi, ikuti instruksi login yang muncul pada sel unduhan.
 
@@ -93,30 +83,17 @@ ProjekPSD_Kelompok-F/
    ```bash
    python -m venv venv
    source venv/bin/activate        # Windows: venv\Scripts\activate
-   pip install -r requirements.txt
+   pip install kagglehub pandas numpy matplotlib seaborn scikit-learn imbalanced-learn jupyter
    ```
-4. Jalankan Jupyter lalu buka notebook.
+4. Jalankan Jupyter lalu buka notebook `OUTPUT PROJECT/PSDS.ipynb`.
    ```bash
    jupyter notebook
    ```
 5. Pilih **Kernel**, lalu **Restart & Run All**.
 
-Jika berkas CSV sudah ada di folder `data/`, ubah path pada sel pembacaan data agar tidak mengunduh ulang.
+Jika ingin memakai berkas CSV yang sudah ada di repositori, ubah path pada sel pembacaan data ke `student_dropout_dataset_v3.csv` agar tidak mengunduh ulang dari Kaggle.
 
 ### Library yang digunakan
-
-Isi `requirements.txt`:
-
-```
-kagglehub
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-imbalanced-learn
-jupyter
-```
 
 | Library | Fungsi |
 |---|---|
@@ -168,17 +145,18 @@ Pembahasan lengkap ada pada Bab IV dan Bab V laporan akhir.
 |---|---|
 | Repositori GitHub | https://github.com/faisaldilla/ProjekPSD_Kelompok-F |
 | Dataset Kaggle | https://www.kaggle.com/datasets/meharshanali/student-dropout-prediction-dataset |
-| Google Colab | [ISI] |
-| Notebook proyek | [ISI] |
-| Laporan akhir | [ISI] |
-| Slide presentasi | [ISI] |
-| Dokumentasi penggunaan AI | [ISI] |
+| Google Colab | https://colab.research.google.com/github/faisaldilla/ProjekPSD_Kelompok-F/blob/main/OUTPUT%20PROJECT/PSDS.ipynb |
+| Notebook proyek | https://github.com/faisaldilla/ProjekPSD_Kelompok-F/blob/main/OUTPUT%20PROJECT/PSDS.ipynb |
+| Laporan akhir | https://github.com/faisaldilla/ProjekPSD_Kelompok-F/blob/main/OUTPUT%20PROJECT/PSD%20Kelompok%20F.pdf |
+| Slide presentasi | https://github.com/faisaldilla/ProjekPSD_Kelompok-F/blob/main/OUTPUT%20PROJECT/PPT_Projek%20PSD%20KELOMPOK%20F.pdf |
+| Dokumentasi penggunaan AI | Lampiran 2 pada laporan akhir |
+| Pembagian tugas | Lampiran 3 pada laporan akhir |
 | Riwayat commit setiap anggota | https://github.com/faisaldilla/ProjekPSD_Kelompok-F/commits |
-| Percakapan AI yang digunakan | Lihat Lampiran 2 pada laporan akhir |
+| Percakapan AI yang digunakan | Lampiran 2 pada laporan akhir |
 
 ## Penggunaan AI
 
-Penggunaan AI selama proyek (ChatGPT dan Claude) didokumentasikan lengkap dengan tujuan, prompt, tautan percakapan, dan bentuk modifikasinya pada Lampiran 2 laporan akhir dan pada `docs/dokumentasi_penggunaan_ai.md`.
+Penggunaan AI selama proyek (ChatGPT dan Claude) didokumentasikan lengkap dengan tujuan, prompt, tautan percakapan, dan bentuk modifikasinya pada Lampiran 2 laporan akhir.
 
 ## Keterbatasan
 
